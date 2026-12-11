@@ -18,7 +18,6 @@ building multi-agent workflows, grounded RAG pipelines, and full-stack AI produc
 <a href="#featured-projects">projects</a> &nbsp;·&nbsp;
 <a href="#open-source">open source</a> &nbsp;·&nbsp;
 <a href="#stack">stack</a> &nbsp;·&nbsp;
-<a href="https://rishi-builds.vercel.app">portfolio</a> &nbsp;·&nbsp;
 <a href="#find-me">contact</a>
 </sub>
 
@@ -124,7 +123,7 @@ Self-hosted filesystem markdown wiki compiling Go, embedded React UI, and SQLite
 
 | repo | what I contributed | PRs / commits | status |
 | :--- | :--- | :--- | :--- |
-| [Priyanshu-byte-coder/devtrack](https://github.com/Priyanshu-byte-coder/devtrack) | unit tests for badge lookup & achievement estimators, badge docs fix | [#4604](https://github.com/Priyanshu-byte-coder/devtrack/pull/4604), [#4547](https://github.com/Priyanshu-byte-coder/devtrack/pull/4547), [#4651](https://github.com/Priyanshu-byte-coder/devtrack/pull/4651) | `2 merged · 1 open` |
+| [Priyanshu-byte-coder/devtrack](https://github.com/Priyanshu-byte-coder/devtrack) | unit tests for badge lookup & achievement estimators, badge docs fix | [#4604](https://github.com/Priyanshu-byte-coder/devtrack/pull/4604), [#4547](https://github.com/Priyanshu-byte-coder/devtrack/pull/4547), [#4651](https://github.com/Priyanshu-byte-coder/devtrack/pull/4651) | `3 merged` |
 | [HackerspaceMumbai/bethuya](https://github.com/HackerspaceMumbai/bethuya) | data snapshot hashing in recommendation audit & planner bug reports | [#105](https://github.com/HackerspaceMumbai/bethuya/pull/105) | `1 open` |
 | [WhyAsh5114/codex-hackathon](https://github.com/WhyAsh5114/codex-hackathon) | gantt timeline, glassmorphic UI overhaul, workflow architecture docs | [10 commits](https://github.com/WhyAsh5114/codex-hackathon/commits?author=RishiBuilds) | `committed` |
 | [SumeetGDoshi/claude-impact-labs-data](https://github.com/SumeetGDoshi/claude-impact-labs-data) | kml geospatial datasets for claude impact labs mumbai | [#1](https://github.com/SumeetGDoshi/claude-impact-labs-data/pull/1) | `1 open` |
